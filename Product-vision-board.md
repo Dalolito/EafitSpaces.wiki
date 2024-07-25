@@ -1,1 +1,1 @@
-[[images/banana.png]]
+Producto
