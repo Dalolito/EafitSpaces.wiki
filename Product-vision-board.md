@@ -1,1 +1,1 @@
-[[images/wizarding-world-legacy-link-reward-wallpaper-0eaee25c51d148b5ada70c8944b7e199.png]]
+Product
