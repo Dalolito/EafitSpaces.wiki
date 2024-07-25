@@ -1,1 +1,1 @@
-[[images/Banana.png]]
+[[figs/Banana.png]]
