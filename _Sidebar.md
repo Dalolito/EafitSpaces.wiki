@@ -1,6 +1,9 @@
 ## [Home](https://github.com/Dalolito/EafitSpaces/wiki)
 
 ## [Reports](https://github.com/Dalolito/EafitSpaces/wiki/Reports)
+1. Weekly meetings
+
+2. Retrospective
 
 ## [Activities](https://github.com/Dalolito/EafitSpaces/wiki/Activities)
 
