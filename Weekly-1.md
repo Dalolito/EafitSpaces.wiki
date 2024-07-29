@@ -30,3 +30,4 @@ No activity was carried out since classes had not started.
 Work on the creation of the GitHub and work on the product vision board    
 
 ### There is an obstacle in the way?
+Recognize the important points and objectives of the project
