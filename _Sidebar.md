@@ -2,6 +2,8 @@
 
 ## [Reports](https://github.com/Dalolito/EafitSpaces/wiki/Reports)
 1. Weekly meetings
+   1. Weekly 1
+   2. Weekly 2
 
 2. Retrospective
 
