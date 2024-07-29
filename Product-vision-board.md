@@ -1,1 +1,1 @@
-Product
+[[images/product_vision_board.png]]
