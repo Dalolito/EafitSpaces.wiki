@@ -1,5 +1,7 @@
 ## [Home](https://github.com/Dalolito/EafitSpaces/wiki)
 
+## [Deliverables](https://github.com/Dalolito/EafitSpaces/wiki/Deliverables)
+
 ## [Reports](https://github.com/Dalolito/EafitSpaces/wiki/Reports)
 1. Weekly meetings
    1. [Weekly 1](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-1)
