@@ -1,4 +1,4 @@
-
+[[images/domain_model.png]]
 
 ### Link
 
