@@ -1,1 +1,1 @@
-Domain
+[[images/domain_model.png]]
