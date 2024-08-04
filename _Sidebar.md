@@ -6,6 +6,7 @@
 1. Weekly meetings
    1. [Weekly 1: 24/07/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-1)
    2. [Weekly 2: 29/07/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-2)
+   3. [Weekly 3: 02/08/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-3)
 
 2. Retrospective
 
