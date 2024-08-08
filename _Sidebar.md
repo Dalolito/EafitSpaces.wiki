@@ -15,3 +15,5 @@
    1. [Product vision board](https://github.com/Dalolito/EafitSpaces/wiki/Product-vision-board)
    2. [Requirements Prioritization](https://github.com/Dalolito/EafitSpaces/wiki/Requirements-Prioritization)
    3. [Domain Model](https://github.com/Dalolito/EafitSpaces/wiki/Domain-Model)
+   4. [High-level Design](https://github.com/Dalolito/EafitSpaces/wiki/High%E2%80%90level-Design)
+
