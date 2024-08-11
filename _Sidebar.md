@@ -2,6 +2,8 @@
 
 ## Deliverables
 
+1. [Deliverable 1: Project Definition and Software Requirements Specification](https://github.com/Dalolito/EafitSpaces/wiki/Deliverable-1)
+
 ## Reports
 1. Weekly meetings
    1. [Weekly 1: 24/07/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-1)
