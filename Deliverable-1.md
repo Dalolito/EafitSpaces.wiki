@@ -55,7 +55,7 @@ Functions for Administrative Staff:
 ## 3.4 Performance Requirements
 ## 3.5 Logical Database Requirements 
 ## 3.6 Design Constraints
-## 4. Video
+# 4. Video
 
 > * [Video About our Project](https://youtu.be/BQVvVDZ6kTM)
 
