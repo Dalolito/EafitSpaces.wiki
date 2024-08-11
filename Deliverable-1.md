@@ -57,10 +57,8 @@ Functions for Administrative Staff:
 ## 3.6 Design Constraints
 ## 4. Video
 
-> * Video About our Project
-[Link](https://youtu.be/BQVvVDZ6kTM)
+> * [Video About our Project](https://youtu.be/BQVvVDZ6kTM)
 
 # 5. Project Management
 
-> * Backlog
-[Link](https://github.com/users/Dalolito/projects/2)
+> * [Backlog](https://github.com/users/Dalolito/projects/2)
