@@ -4,15 +4,53 @@
 EAFIT University has an innumerable number of spaces that students, professors and administrative staff can access for different uses such as teaching, tutoring, meetings for student groups, administrative meetings, among many others. However, to use these spaces and reserve them, it must be done through a form or in person for music spaces. Therefore, to solve this problem, we seek to develop a web application that allows the search for spaces available at the time for use and to reserve them.
 
 ## 1.2 Scope
+
+EafitSpaces is a web application made for all students, teachers and administrative staff of EAFIT University. This system will allow you to view and reserve all available spaces, from classrooms to auditoriums. Our system will help save time and have greater efficiency and response when reserving an educational space. Our system will also allow administrative staff to add and manage spaces, as well as view statistics.
+
 ## 1.3 Product Overview
 ### 1.3.1 Product Perspective
-### 1.3.2 User Characteristics
-### 1.3.3 Limitations
+### 1.3.2 Product Functions
+
+Functions for Students and Teachers:
+* Space Reservation: Students and teachers will be able to reserve the different spaces that are available.
+* Viewing the main characteristics of the spaces: Students and teachers will be able to see the characteristics of all the spaces at any time in order to select the most convenient option
+* Filtering the spaces: Students and teachers will be able to filter the required spaces according to their needs
+* Canceling or changing a reservation: Students and teachers will be able to cancel or change a reservation at any time after having made it
+
+Functions for Administrative Staff:
+* Reservation Management: Administrative staff will be able to not only view spaces and reservations made, but will also be able to delete and/or change reservations made depending on the need
+* Viewing Statistics: Administrative staff will be able to view statistics in real time with which they will be able to track reservations, spaces that are most used, among others
+
+### 1.3.3 User Characteristics
+### 1.3.4 Limitations
 ## 1.4 Definitions
 # 2. References
 # 3. Specific Requirements
 ## 3.1 External Interfaces
 ## 3.2 Functions
+
+* RF1: The system shall allow students and professors to reserve rooms for their activities.
+* RF2: The system shall enable students and professors to view the main characteristics of the rooms, such as capacity and available devices.
+* RF3: The system shall provide real-time information about room availability to students and professors.
+* RF4: The system shall allow the administrative staff to cancel reservations.
+* RF5: The system shall enable students, professors, and administrative staff to manually cancel or change reservations.
+* RF6: The system shall implement user authentication for students, professors, and administrative staff.
+* RF7: The system shall allow the administrative staff to filter rooms based on different criteria.
+* RF8: The system shall enable the administrative staff to consult reservations.
+* RF9: The system shall allow students and professors to filter reservations according to specific needs.
+* RF10: The system shall provide administrative staff with reports of the information collected from reservations.
+* RF11: The system shall allow the administrative staff to change the characteristics of a room.
+* RF12: The system shall offer an easy and intuitive interface for students, professors, and administrative staff.
+* RF13: The system shall enable students and professors to rate the service after using it.
+* RF14: The system shall provide instant reservation confirmation to students and professors.
+* RF15: The system shall include a chatbot for the administrative staff, providing recommendations and information about room reservations.
+* RF16: The system shall offer a chatbot to the administrative staff for recommendations about the administration of university services, such as bathroom cleaning schedules.
+* RF17: The system shall present data collected from reservations using statistics and graphics.
+* RF18: The system shall maintain a reservation history for administrative staff.
+* RF19: The system shall include a guide map feature accessible to students, professors, and administrative staff.
+* RF20: The system shall present a heat map of the university blocks for the administrative staff.
+
+
 ## 3.3 Usability Requirements
 ## 3.4 Performance Requirements
 ## 3.5 Logical Database Requirements 
