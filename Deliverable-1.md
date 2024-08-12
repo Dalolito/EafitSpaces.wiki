@@ -85,8 +85,32 @@ The average time required to complete a salon reservation from start of the proc
 Data Entry Error Rate:
 The system should have a minimum data entry error rate. This refers to errors made by users when entering information into the booking forms, such as dates or room details. The system should provide clear validations and error messages to help users correct any incorrect entries.
 ## 3.4 Performance Requirements
+Number of Concurrent Users:
+EafitSpaces must be able to support at least 200 concurrent users without significant performance degradation. This includes users performing searches, making reservations and managing rooms in real time.
+
+Room Search Response Time:
+The system should provide room search results in less than 3 seconds for queries with basic filters (such as date and time). 
+
+Transaction Processing Capacity:
+The system must be capable of processing up to 50 room reservations per minute during periods of high demand. This includes checking availability, updating room status and generating confirmations.
+
+Information Management:
+EafitSpaces must handle up to 1000 salon and reservation records in the database without impacting performance. Information should include details such as room capacity, availability and past bookings.
+
+Home Page Load Time:
+The system home page should load in less than 2 seconds under normal loading conditions. During peak demand periods, the load time should not exceed 4 seconds.
 ## 3.5 Logical Database Requirements 
+Types of Information Used by Functions:
+The database should store information related to rooms, reservations, and users. This includes room data (such as name, capacity, location, and available equipment), reservation data (such as date, time, duration, and user who made the reservation), and user data (such as identifiers, names, e-mail addresses, and roles).
+
+Frequency of Use:
+Reservation and availability information should be updated in real time. Data on rooms and users are updated frequently, with changes in reservations or profile updates. The database is expected to handle multiple updates per minute during periods of high demand.
+
+Access Capabilities:
+The database must allow concurrent access for multiple users and processes. Administrators should have full access to manage and review reservations, while users have limited access to view and make reservations. In addition, appropriate access controls should be implemented to protect sensitive information and ensure data security.
+
 ## 3.6 Design Constraints
+
 # 4. Video
 
 > * [Video About our Project](https://youtu.be/BQVvVDZ6kTM)
