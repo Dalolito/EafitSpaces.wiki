@@ -48,6 +48,11 @@ USER EXPERIENCE UE: the experience of someone using a product, system, or servic
 RESPONSIVE WEB DESIGN RWD: is a design approach that addresses the range of devices and device sizes, enabling automatic adaption to the screen, whether the content is viewed on a tablet, phone, television, or watch 
 
 # 2. References
+
+![imagen de referencia](https://github.com/Dalolito/EafitSpaces/blob/main/WhatsApp%20Image%202024-08-11%20at%208.48.10%20PM%20(1).jpeg)
+
+
+
 # 3. Specific Requirements
 ## 3.1 External Interfaces
 no aplica a nuestro proyecto
