@@ -35,6 +35,10 @@ Students and teachers, generally in higher education and with varying levels of 
 Administrators have a high level of education and experience in resource administration and system management. They are advanced users who require access to administrative functions of the system, such as reservation management, reporting and system configurations.
 
 ### 1.3.4 Limitations
+The development and implementation of EafitSpaces is subject to several constraints that may influence the way the project is carried out and the options available to the vendor. 
+EafitSpaces needs to integrate with other existing university systems, such as the academic management system and the authentication system. These interfaces need to be carefully designed to ensure smooth integration and avoid conflicts with existing systems.
+The system must provide control functions for reservation management, room management and access configuration. These functions must be precise and well-defined to avoid errors and misunderstandings.
+The application must meet high-quality standards, including reliability and availability. The system is expected to operate continuously and efficiently, minimizing downtime and errors.
 ## 1.4 Definitions
 # 2. References
 # 3. Specific Requirements
