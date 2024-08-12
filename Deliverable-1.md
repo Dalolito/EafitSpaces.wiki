@@ -76,14 +76,22 @@ no aplica a nuestro proyecto
 
 
 ## 3.3 Usability Requirements
-Ease of Navigation:
+
+UR1:Ease of Navigation:
 Users should be able to find and use core system functions (such as room search, reservation, and availability display) with no more than three clicks from the home screen. 
 
-Booking Time:
+UR2:Booking Time:
 The average time required to complete a salon reservation from start of the process to confirmation should be less than 5 minutes. This includes selecting the room, entering details, and receiving a confirmation.
 
-Data Entry Error Rate:
+UR3:Data Entry Error Rate:
 The system should have a minimum data entry error rate. This refers to errors made by users when entering information into the booking forms, such as dates or room details. The system should provide clear validations and error messages to help users correct any incorrect entries.
+
+UR4: Users should be able to filter spaces or reservations and receive results in no more than 5 seconds.
+
+UR5: The system should be able to generate reports for administrators in no more than 1 minute.
+
+UR6: The average user rating for their experience within the application should not be lower than 4 (using a 1 to 5 scale).
+
 ## 3.4 Performance Requirements
 Number of Concurrent Users:
 EafitSpaces must be able to support at least 200 concurrent users without significant performance degradation. This includes users performing searches, making reservations and managing rooms in real time.
@@ -110,6 +118,11 @@ Access Capabilities:
 The database must allow concurrent access for multiple users and processes. Administrators should have full access to manage and review reservations, while users have limited access to view and make reservations. In addition, appropriate access controls should be implemented to protect sensitive information and ensure data security.
 
 ## 3.6 Design Constraints
+DC1: The visual design of the application must follow guidelines and color palettes consistent with other university services and systems, as it is intended to be part of those systems.
+
+DC2: The data management system must be scalable to accommodate the potential number of users within the university.
+
+DC3: The application must be able to handle all exceptions in a way that ensures the user understands what might be happening and avoids "error" screens.
 
 # 4. Video
 
