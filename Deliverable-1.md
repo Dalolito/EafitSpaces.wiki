@@ -112,10 +112,16 @@ Types of Information Used by Functions:
 The database should store information related to rooms, reservations, and users. This includes room data (such as name, capacity, location, and available equipment), reservation data (such as date, time, duration, and user who made the reservation), and user data (such as identifiers, names, e-mail addresses, and roles).
 
 Frequency of Use:
-Reservation and availability information should be updated in real time. Data on rooms and users are updated frequently, with changes in reservations or profile updates. The database is expected to handle multiple updates per minute during periods of high demand.
+Reservation and availability information should be updated in real-time. Data on rooms and users are updated frequently, with changes in reservations or profile updates. The database is expected to handle multiple updates per minute during periods of high demand.
 
 Access Capabilities:
 The database must allow concurrent access for multiple users and processes. Administrators should have full access to manage and review reservations, while users have limited access to view and make reservations. In addition, appropriate access controls should be implemented to protect sensitive information and ensure data security.
+
+Data Entities and Their Relationships: The model will include entities such as users, spaces, reservations, and resources. Each reservation must have associated space, user, and resources.
+
+Integrity Constraints: Each person must have a unique user account and related data. Information about spaces and reservations can only be modified by administrators, who will not have access to sensitive elements such as user passwords.
+
+Data Retention Requirements: User data will be retained as long as the user remains active. Reservation data will be kept for up to one year after the reservation. Data about spaces will be retained while the spaces remain enabled.
 
 ## 3.6 Design Constraints
 DC1: The visual design of the application must follow guidelines and color palettes consistent with other university services and systems, as it is intended to be part of those systems.
