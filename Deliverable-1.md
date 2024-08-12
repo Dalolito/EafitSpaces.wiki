@@ -9,6 +9,14 @@ EafitSpaces is a web application made for all students, teachers and administrat
 
 ## 1.3 Product Overview
 ### 1.3.1 Product Perspective
+EasfitSpaces is an application developed as part of the university's ecosystem of tools. It aims to optimize the room booking process by integrating efficiently with existing systems and providing an intuitive interface for users. The system communicates with the academic resource management system to obtain room availability information. This integration allows reservation data to be synchronized and updated in real-time, ensuring a seamless experience for users.
+
+The EafitSpaces user interface is designed to be intuitive, allowing users to select specific rooms, view their availability in real-time, and make reservations through a streamlined process.
+
+The system will be continuously monitored to ensure availability. Weekly preventive maintenance will be performed to ensure optimal performance of the application.
+
+EafitSpaces will need to be adapted to the university's internal network, and the interface will need to be customized with institutional branding. In addition, access settings will need to be adjusted depending on the type of user (student, teacher, administrator), ensuring that each group has access to the appropriate functionalities within the system.
+
 ### 1.3.2 Product Functions
 
 Functions for Students and Teachers:
