@@ -50,6 +50,7 @@ RESPONSIVE WEB DESIGN RWD: is a design approach that addresses the range of devi
 # 2. References
 # 3. Specific Requirements
 ## 3.1 External Interfaces
+no aplica a nuestro proyecto
 ## 3.2 Functions
 
 * RF1: The system shall allow students and professors to reserve rooms for their activities.
