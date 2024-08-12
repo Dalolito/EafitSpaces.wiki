@@ -76,6 +76,14 @@ no aplica a nuestro proyecto
 
 
 ## 3.3 Usability Requirements
+Ease of Navigation:
+Users should be able to find and use core system functions (such as room search, reservation, and availability display) with no more than three clicks from the home screen. 
+
+Booking Time:
+The average time required to complete a salon reservation from start of the process to confirmation should be less than 5 minutes. This includes selecting the room, entering details, and receiving a confirmation.
+
+Data Entry Error Rate:
+The system should have a minimum data entry error rate. This refers to errors made by users when entering information into the booking forms, such as dates or room details. The system should provide clear validations and error messages to help users correct any incorrect entries.
 ## 3.4 Performance Requirements
 ## 3.5 Logical Database Requirements 
 ## 3.6 Design Constraints
