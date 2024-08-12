@@ -30,6 +30,10 @@ Functions for Administrative Staff:
 * Viewing Statistics: Administrative staff will be able to view statistics in real time with which they will be able to track reservations, spaces that are most used, among others
 
 ### 1.3.3 User Characteristics
+For all user groups, the application must ensure intuitive navigation and adequate accessibility. The EafitSpaces interface will be designed to be inclusive and adaptable to the needs of each type of user, ensuring that everyone can use the system effectively and efficiently.
+Students and teachers, generally in higher education and with varying levels of training, have basic experience in the use of web and mobile applications. Most are proficient in the use of basic technologies. The design should be intuitive and easy to use.
+Administrators have a high level of education and experience in resource administration and system management. They are advanced users who require access to administrative functions of the system, such as reservation management, reporting and system configurations.
+
 ### 1.3.4 Limitations
 ## 1.4 Definitions
 # 2. References
