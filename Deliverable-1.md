@@ -40,6 +40,13 @@ EafitSpaces needs to integrate with other existing university systems, such as t
 The system must provide control functions for reservation management, room management and access configuration. These functions must be precise and well-defined to avoid errors and misunderstandings.
 The application must meet high-quality standards, including reliability and availability. The system is expected to operate continuously and efficiently, minimizing downtime and errors.
 ## 1.4 Definitions
+DATABASE: a large amount of information stored in a computer system in such a way that it can be easily looked at or changed 
+USER: someone who uses a product, machine, or service 
+ADMINISTER: to control the operation or arrangement of something 
+USER INTERFACE UI: the way in which the information on a computer, phone, etc. and instructions on how to use it are arranged on the screen and shown to the user 
+USER EXPERIENCE UE: the experience of someone using a product, system, or service, for example whether he or she finds it enjoyable and easy to use 
+RESPONSIVE WEB DESIGN RWD: is a design approach that addresses the range of devices and device sizes, enabling automatic adaption to the screen, whether the content is viewed on a tablet, phone, television, or watch 
+
 # 2. References
 # 3. Specific Requirements
 ## 3.1 External Interfaces
