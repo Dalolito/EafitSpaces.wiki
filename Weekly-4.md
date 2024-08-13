@@ -20,10 +20,10 @@ I had difficulty with a part of the user authentication.
 ## Camilo:  
 
 ### What did you do last week?
-I w
+I worked on developing my requirements, including being able to filter spaces and see their details, as well as organizing the design of the application a bit.
 
 ### What are you going to do next week?
-After the project base is created, I will begin to work on my requirements for delivery, which are to be able to see the characteristics of the rooms to reserve and see the available rooms.
+I will work on the support of the first deliverable of the project as well as on the pitch and I will begin to organize the requirements of the next delivery.
 
 ### There is an obstacle in the way? 
-Time to work on requirements for delivery
+When designing the page, it got a bit complicated with the HTML and the forms.
