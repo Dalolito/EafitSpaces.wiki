@@ -9,6 +9,7 @@
    1. [Weekly 1: 24/07/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-1)
    2. [Weekly 2: 29/07/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-2)
    3. [Weekly 3: 02/08/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-3)
+   4. [Weekly 4: 09/08/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-4)
 
 2. Retrospective
 
