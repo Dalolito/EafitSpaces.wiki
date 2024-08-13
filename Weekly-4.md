@@ -1,10 +1,13 @@
 ## David:  
 
-### What did you do last week?
+### What did you do last week? 
+Create the project structure in Git and implement the functionalities for viewing available spaces and making reservations.
 
 ### What are you going to do next week?
+I will assist with the missing documentation for the first deliverable and check for possible errors in the current functionalities, especially in the login and reservation features.
 
 ### There is an obstacle in the way? 
+Preparing our first pitch might be challenging due to everything we need to cover in a short amount of time and because it's our first time doing it.
 
 ## Sara
 
