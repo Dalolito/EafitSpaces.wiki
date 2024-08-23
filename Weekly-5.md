@@ -12,10 +12,10 @@ Maybe the requirement prioritization needs to be reconsidered.
 ## Sara:  
 
 ### What did you do last week?
-I made corrections in the requirement that was assigned to me.    
+I made corrections to the requirement that was assigned to me.    
 
 ### What are you going to do next week?
-I will start to program the requirement that corresponds to me and make the models of the program.  
+I will plan with my group the assignments of the next sprint's requirements.
 
 ### There is an obstacle in the way?
 I had difficulty with a part of the user authentication. 
@@ -23,10 +23,10 @@ I had difficulty with a part of the user authentication.
 ## Camilo:  
 
 ### What did you do last week?
-I was organizing the requirements to be met for the next sprint
+I was finishing my requirement and design of the web application.
 
 ### What are you going to do next week?
 I will start with the requirements that were assigned to me for the next sprint.
 
 ### There is an obstacle in the way?
-Organize the way in which to say the pitch since it must be done with a different approach
+Organize how to say the pitch since it must be done with a different approach
