@@ -12,7 +12,7 @@ Maybe the requirement prioritization needs to be reconsidered.
 ## Sara:  
 
 ### What did you do last week?
-I made corrections to the domain model in order to start programming the corresponding requirements.   
+I made corrections in the requirement that was assigned to me.    
 
 ### What are you going to do next week?
 I will start to program the requirement that corresponds to me and make the models of the program.  
