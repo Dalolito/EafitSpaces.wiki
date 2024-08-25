@@ -14,7 +14,7 @@
    6. [Weekly 6: 22/08/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-6)
 
 2. Retrospective
-   1. [Retrospective1:](https://github.com/Dalolito/EafitSpaces/wiki/Retrospective%E2%80%90-sprint1)
+   1. [Retrospective1](https://github.com/Dalolito/EafitSpaces/wiki/Retrospective%E2%80%90-sprint1)
 
 ## Activities
 
