@@ -58,25 +58,25 @@ Does not apply to our project
 
 ## 3.2 Functions
 
-*RF1: The system shall provide students and professors with the ability to reserve rooms for their activities.
-*RF2: The system shall show the main characteristics of the rooms, such as capacity and available devices.
-*RF3: The system shall show real-time information about room availability.
-*RF4: The system shall provide administrative staff with the ability to cancel reservations.
-*RF5: The system shall provide students, professors, and administrative staff with the ability to cancel or modify reservations.
-*RF6: The system shall support user authentication for students, professors, and administrative staff.
-*RF7: The system shall show the actual reservations only to administrative staff.
-*RF8: The system shall provide students, professors, and administrative staff with the ability to filter rooms according to specific parameters.
-*RF9: The system shall provide the administrative staff with the ability to add a new space.
-*RF10: The system shall provide the administrative staff with the ability to modify the characteristics of any space.
-*RF11: After making a reservation, the system shall show instant reservation confirmation.
-*RF12: The system shall show the reservation history for any user.
-*RF13: The system should generate administrative reports from reservation data only for the administrative staff.
-*RF14: The system should provide the administrative staff with the ability to generate statistical charts and graphics about reservation data.
-*RF15: After making a reservation, the system could provide students and professors with the ability to rate the room.
-*RF16: The system could generate a chatbot interface that provides recommendations and information about room reservations.
-*RF17: The system could generate a chatbot interface for recommendations regarding the administration of university services, such as bathroom cleaning schedules, only for the administrative staff.
-*RF18: The system could show an interactive map feature.
-*RF19: The system could show a heat map of university buildings only for the administrative staff.
+* RF1: The system shall provide students and professors with the ability to reserve rooms for their activities.
+* RF2: The system shall show the main characteristics of the rooms, such as capacity and available devices.
+* RF3: The system shall show real-time information about room availability.
+* RF4: The system shall provide administrative staff with the ability to cancel reservations.
+* RF5: The system shall provide students, professors, and administrative staff with the ability to cancel or modify reservations.
+* RF6: The system shall support user authentication for students, professors, and administrative staff.
+* RF7: The system shall show the actual reservations only to administrative staff.
+* RF8: The system shall provide students, professors, and administrative staff with the ability to filter rooms according to specific parameters.
+* RF9: The system shall provide the administrative staff with the ability to add a new space.
+* RF10: The system shall provide the administrative staff with the ability to modify the characteristics of any space.
+* RF11: After making a reservation, the system shall show instant reservation confirmation.
+* RF12: The system shall show the reservation history for any user.
+* RF13: The system should generate administrative reports from reservation data only for the administrative staff.
+* RF14: The system should provide the administrative staff with the ability to generate statistical charts and graphics about reservation data.
+* RF15: After making a reservation, the system could provide students and professors with the ability to rate the room.
+* RF16: The system could generate a chatbot interface that provides recommendations and information about room reservations.
+* RF17: The system could generate a chatbot interface for recommendations regarding the administration of university services, such as bathroom cleaning schedules, only for the administrative staff.
+* RF18: The system could show an interactive map feature.
+* RF19: The system could show a heat map of university buildings only for the administrative staff.
 
 
 
