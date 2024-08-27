@@ -1,10 +1,13 @@
 ## David:  
 
 ### What did you do last week?
+Recheck the order of the requirements we had structured, although this will have to be done again for this week.
 
 ### What are you going to do next week?
+I will adapt the requirements based on the suggestions given for delivery 1, update them in the backlog, and be responsible for adjusting the sprint 1 requirements in the backlog and adding those for sprint 2, as well as distributing tasks among my teammates. I will also start developing my requirements.
 
 ### There is an obstacle in the way?
+An obstacle we had and still have been that by delivering the requirements late, we are a bit behind in fully fixing them, which could affect future sprints
 
 ## Sara:  
 
