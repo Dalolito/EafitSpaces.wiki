@@ -15,15 +15,14 @@ An obstacle we had and still have been that by delivering the requirements late,
 Sprint one presentation was held last week and recommendations were heard. 
 
 ### What are you going to do next week?
-I am going to plan with my group the next requirements and start thinking and designing the one that corresponds to me. 
-
+I will plan with my group the next requirements and start thinking and designing the one that corresponds to me. Also, I will make mockups of the next requirements to have a standard design.  
 ### There is an obstacle in the way?
-for the moment none
+Fixing the wrong requirements, because this could affect future sprints  
 
 ## Camilo:  
 
 ### What did you do last week?
-The first delivery was presented and corrections were made with respect to what the teacher told us.
+The first delivery was presented and corrections were made about what the teacher told us.
 
 ### What are you going to do next week?
 I will start working on my requirements for the next delivery.
