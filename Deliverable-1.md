@@ -58,26 +58,30 @@ Does not apply to our project
 
 ## 3.2 Functions
 
-* RF1: The system shall provide students and professors with the ability to reserve rooms for their activities.  
-* RF2: The system shall show the main characteristics of the rooms, such as capacity and available devices.  
-* RF3: The system shall show real-time information about room availability.  
-* RF4: The system shall provide administrative staff with the ability to cancel reservations.
-* RF5: The system shall display an interface for the navigation of administrative staff in their functionalities.
-* RF6: The system shall provide students, professors, and administrative staff with the ability to cancel or modify reservations.
-* RF7: The system shall support user authentication for students, professors, and administrative staff.  
-* RF8: The system shall show the actual reservations only to administrative staff.
-* RF9: The system shall provide students, professors, and administrative staff with the ability to filter rooms according to specific parameters.  
-* RF10: The system shall provide the administrative staff with the ability to add a new space.
-* RF11: The system shall provide the administrative staff with the ability to modify the characteristics of any space.
-* RF12: After making a reservation, the system shall show instant reservation confirmation.
-* RF13: The system shall show the reservation history for any user.
-* RF14: The system should generate administrative reports from reservation data only for the administrative staff.
-* RF15: The system should provide the administrative staff with the ability to generate statistical charts and graphics about reservation data.
-* RF16: After making a reservation, the system could provide students and professors with the ability to rate the room.
-* RF17: The system could generate a chatbot interface that provides recommendations and information about room reservations.
-* RF19: The system could generate a chatbot interface for recommendations regarding the administration of university services, such as bathroom cleaning schedules, only for the administrative staff.
-* RF19: The system could show an interactive map feature.
-* RF20: The system could show a heat map of university buildings only for the administrative staff.
+* RF1: The system shall provide students and professors with the ability to reserve rooms for their activities.
+* RF2: The system shall show the main characteristics of the rooms, such as capacity and available devices.
+* RF3: The system shall show real-time information about room availability.
+* RF4: The system shall display an interface for administrative staff to navigate their functionalities: show reservations, add spaces, view statistics and reports, and add resources.
+* RF5: The system shall provide students, professors, and administrative staff with the ability to cancel reservations.
+* RF6: The system shall provide administrative staff with the ability to modify reservations.
+* RF7: If the user enters the correct credentials during login, the system shall display the main page of the application.
+* RF8: If the user enters correct data during the sign-up, the system shall register the user in the user database.
+* RF9: The system shall show the actual reservations only to administrative staff.
+* RF10: The system shall provide students, professors, and administrative staff with the ability to filter rooms according to the following parameters: room type, block, capacity, or available resources.
+* RF11: The system shall provide the administrative staff with the ability to add a new space.
+* RF12: The system shall allow administrative staff to add new resources to the spaces.
+* RF13: The system shall provide the administrative staff with the ability to modify the characteristics of any space.
+* RF14: After making a reservation, the system shall show instant reservation confirmation.
+* RF15: The system shall show the reservation history for any user.
+* RF16: The system should generate administrative reports from reservation data only for the administrative staff.
+* RF17: The system should provide the administrative staff with the ability to generate statistical charts about reservation data.
+* RF18: The system should provide the administrative staff with the ability to generate graphics about reservation data.
+* RF19: After making a reservation, the system could provide students and professors with the ability to rate the room.
+* RF20: The system could provide a chatbot interface that provides recommendations and information about room reservations.
+* RF21: The system could provide a chatbot interface for recommendations regarding the administration of university services, such as bathroom cleaning schedules, only for the administrative staff.
+* RF22: The system could show an interactive map feature.
+* RF23: The system could show a heat map of university buildings only for the administrative staff.
+
 
 
 
