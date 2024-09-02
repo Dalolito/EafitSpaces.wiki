@@ -23,5 +23,5 @@
    3. [Domain Model](https://github.com/Dalolito/EafitSpaces/wiki/Domain-Model)
    4. [High-level Design](https://github.com/Dalolito/EafitSpaces/wiki/High%E2%80%90level-Design)
    5. [Models in class](https://github.com/Dalolito/EafitSpaces/wiki/Models)
-   6. [Models](https://github.com/Dalolito/EafitSpaces/wiki/modelos)
+   6. [Models](https://github.com/Dalolito/EafitSpaces/wiki/Final-Models)
 
