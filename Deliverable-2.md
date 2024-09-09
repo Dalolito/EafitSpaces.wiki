@@ -14,6 +14,12 @@
 
 # 2. Mockups
 
+[[images/mockup_0.png]]
+[[images/mockup_1.png]]
+[[images/mockup_2.png]]
+[[images/mockup_3.png]]
+[[images/mockup_4.png]]
+
 # 3. Repository
 
 > * [Link Repository](https://github.com/Dalolito/EafitSpaces)
