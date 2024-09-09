@@ -20,7 +20,7 @@
 
 # 4. Video
 
-> * 
+> * [Link Video](https://eafit-my.sharepoint.com/:v:/g/personal/dloperal2_eafit_edu_co/EcIJXl5cgp9KtkscfBBBMtUB7l740-YwCRFq0KfaXNG2bw?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view)
 
 # 5. Project Management
 
