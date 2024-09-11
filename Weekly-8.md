@@ -1,6 +1,6 @@
 ## David:   
 
-##What did you do last week
+## What did you do last week
  I finished the deployment diagram and developed the first assigned requirement. 
 
  ## What are you going to do next week
