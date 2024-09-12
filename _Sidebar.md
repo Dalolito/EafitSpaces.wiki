@@ -18,6 +18,7 @@
    
 2. Retrospective
    1. [Retrospective1](https://github.com/Dalolito/EafitSpaces/wiki/Retrospective%E2%80%90-sprint1)
+   2. [Retrospective2](https://github.com/Dalolito/EafitSpaces/wiki/Retrospective%E2%80%90-sprint2)
 
 ## Activities
 
