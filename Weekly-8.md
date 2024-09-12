@@ -26,7 +26,7 @@ I encountered some difficulties in modifying the reservations as it is linked to
 I finished completing all the requirements for Sprint 2 and also organized the application design.
 
 ### What are you going to do next week?
-
+Fix the functional part of the reservation form since when booking the confirmation screen does not appear
 
 ### There is an obstacle in the way?
- 
+None
