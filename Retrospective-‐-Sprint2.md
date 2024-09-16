@@ -1,8 +1,8 @@
-## What should we continue doing (best practices)?**:  
+## What should we continue doing (best practices)?:  
 To maintain the quality of our project, it's essential to continue following well-established design patterns that ensure consistency and clarity. We should also persist in regularly updating the GitHub repository, making detailed and organized commits that reflect our progress. Additionally, maintaining clear and effective communication within the team is crucial to ensure that everyone is aligned and working towards the same goals. Finally, we must stay on track with the requirements, as the success of our project heavily depends on meeting them on time and accurately.
 
-## What should we start doing (process improvements)?**:  
+## What should we start doing (process improvements)?:  
 We should begin making more specific and descriptive commits, ensuring that each update clearly documents the changes made. Additionally, any previously unaddressed requirements should be thoroughly reviewed and completed. It would also be beneficial to anticipate which future releases will require similar confirmations and align our planning accordingly. This will help the project progress more efficiently and reduce potential delays.
 
-## What should we stop doing (process problems and bottlenecks)?**:  
+## What should we stop doing (process problems and bottlenecks)?:  
 One of the key changes we need to make is to stop over-prioritizing design elements in our requirements, as functionality should take precedence. Design is important, but it should not overshadow the core features and user needs. Additionally, we should move away from using pixel-based measurements in our CSS, switching to percentages to create a more responsive and adaptable layout. These changes will help streamline the development process and emphasize the aspects of the project that truly matter: its functionality and user experience.
