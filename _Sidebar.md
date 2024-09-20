@@ -15,6 +15,9 @@
    6. [Weekly 6: 22/08/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-6)
    7. [Weekly 7: 29/08/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-7)
    8. [Weekly 8: 5/09/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-8)
+   9. [Weekly 9: 12/09/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-9)
+
+
    
 2. Retrospective
    1. [Retrospective1](https://github.com/Dalolito/EafitSpaces/wiki/Retrospective-%E2%80%90-Sprint1)
