@@ -8,3 +8,14 @@ I’m going to continue working on the restructuring of the reservation form, an
 
 ### There is an obstacle in the way?
 The biggest challenge is correcting the previous requirements and completing the new ones for this sprint.
+
+## Sara:   
+
+### What did you do last week?
+I reviewed the comments on our project and discussed with my team members how we are going to integrate this and also about sprint 3.
+
+### What are you going to do next week?
+I will start working on my requirements and also on the confirmations of the above requirements. 
+
+### There is an obstacle in the way?
+For the moment only the fact of making the confirmations and that the requirements are complete. 
