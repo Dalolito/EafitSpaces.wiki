@@ -6,7 +6,7 @@
 ## 2.
 ![Logo_opcion 1](https://github.com/user-attachments/assets/113f4459-80cb-47ef-be1e-76ca98d86d41)
 ## 3.
-<img width="197" alt="Logo_opcion 3" src="https://github.com/user-attachments/assets/1c1f2edf-f913-4494-8959-7ac38b1a55f0">
+<img width="197" alt="Logo_opcion 3" src="https://github.com/user-attachments/assets/38d200f4-15ae-4d31-8393-5fba167a898a">
 # Eslogan options:
 ## 1."Your University, Your Space: Reserve Now!" - This slogan highlights personalization, suggesting that the university spaces are tailored for the user.
 ## 2.Reserve Your Room, Ignite Your Ideas! - This version encourages students to take advantage of available spaces for brainstorming and creativity.
