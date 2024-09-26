@@ -11,7 +11,7 @@
 # Eslogan options:
 ### 1."Your University, Your Space: Reserve Now!" - This slogan highlights personalization, suggesting that the university spaces are tailored for the user.
 ### 2.Reserve Your Room, Ignite Your Ideas! - This version encourages students to take advantage of available spaces for brainstorming and creativity.
-#color palettes by adobe and tiendanube:
+# color palettes by adobe and tiendanube:
 ## 1.
 ![WhatsApp Image 2024-09-26 at 11 36 54 AM (1)](https://github.com/user-attachments/assets/650b86e3-5314-4d19-ac01-6f3565347f4f)
 ## 2.
