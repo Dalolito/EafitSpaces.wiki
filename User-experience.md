@@ -1,5 +1,5 @@
-# brand name:
-## EAFIT SPACES
+# Brand Name:
+### EAFIT SPACES
 # Logo options:
 ## 1.
 ![logo_opcion 2](https://github.com/user-attachments/assets/07c5a3c3-e09b-4ccf-87c9-d0e2f4ebae52)
