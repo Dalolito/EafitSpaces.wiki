@@ -10,16 +10,11 @@
 
 ## 1.3 Data Model
 
-![image](https://github.com/user-attachments/assets/5c6d87d2-62f0-4e07-8383-340440f653a1)
+![image](https://github.com/user-attachments/assets/86535808-f1ef-476c-95e5-5f922f01719e)
 
 
-# 2. Mockups
+# 2. Corporate Image
 
-[[images/mockup_0.png]]
-[[images/mockup_1.png]]
-[[images/mockup_2.png]]
-[[images/mockup_3.png]]
-[[images/mockup_4.png]]
 
 # 3. Repository
 
