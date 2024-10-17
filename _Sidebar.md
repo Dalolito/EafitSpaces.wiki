@@ -4,6 +4,7 @@
 
 1. [Deliverable 1: Project Definition and Software Requirements Specification](https://github.com/Dalolito/EafitSpaces/wiki/Deliverable-1)
 2. [Deliverable 2: Solution design + Functionality preview](https://github.com/Dalolito/EafitSpaces/wiki/Deliverable-2)
+3. [Deliverable 3: Corporative Design + Functionality preview](https://github.com/Dalolito/EafitSpaces/wiki/Deliverable-3)
 
 ## Reports
 1. Weekly meetings
