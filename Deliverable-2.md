@@ -10,7 +10,8 @@
 
 ## 1.3 Data Model
 
-[[images/dbModel.jpg]]
+![image](https://github.com/user-attachments/assets/5c6d87d2-62f0-4e07-8383-340440f653a1)
+
 
 # 2. Mockups
 
