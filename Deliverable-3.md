@@ -14,6 +14,9 @@
 
 # 2. Corporate Image
 
+![Captura de pantalla 2024-10-17 210740](https://github.com/user-attachments/assets/062ba9f4-bdc2-44b1-93de-d53cf63d0b57)
+![Captura de pantalla 2024-10-17 210656](https://github.com/user-attachments/assets/344ffcd9-158c-4396-be5a-b6564ab9b0ba)
+
 # 3. Repository
 
 > * [Link Repository](https://github.com/Dalolito/EafitSpaces)
