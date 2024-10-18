@@ -23,7 +23,10 @@
 
 # 4. Video
 
-> * [Link Video](https://eafit-my.sharepoint.com/:v:/g/personal/dloperal2_eafit_edu_co/EcIJXl5cgp9KtkscfBBBMtUB7l740-YwCRFq0KfaXNG2bw?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view)
+> * [Link Video](https://eafit-my.sharepoint.com/:v:/r/personal/dloperal2_eafit_edu_co/Documents/Grabaciones/Llamada%20con%20Camilo%20y%202%20m%C3%A1s-20241017_204853-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=shiyXe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+* [Link Video](https://eafit-my.sharepoint.com/:v:/r/personal/dloperal2_eafit_edu_co/Documents/Grabaciones/Llamada%20con%20Camilo%20y%202%20m%C3%A1s-20241017_150711-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=eh0cCd&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
 
 # 5. Project Management
 
