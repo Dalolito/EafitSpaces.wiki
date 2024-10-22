@@ -18,6 +18,8 @@
    8. [Weekly 8: 5/09/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-8)
    9. [Weekly 9: 12/09/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-9)
    10. [Weekly 10: 19/09/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-10)
+   11. [Weekly 11: 26/09/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-11)
+
 
 
    
