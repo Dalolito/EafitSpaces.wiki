@@ -8,3 +8,14 @@ I will finally finish the new reservation form and adapt it to both the current 
 
 ### There is an obstacle in the way?
 I don't foresee any difficulties, as the issues with the form that arose last time are almost all resolved.
+
+## Sara:   
+
+### What did you do last week?
+I started working on my requirements and also on the confirmations of the above requirements.
+
+### What are you going to do next week?
+I will continue to work on my requirement and look for the most efficient way to do it. 
+
+### There is an obstacle in the way?
+It was a little difficult for me to know how to carry out the request since there were several ways and I didn't know which one was the most effective.
