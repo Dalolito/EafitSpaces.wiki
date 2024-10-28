@@ -21,7 +21,7 @@
    11. [Weekly 11: 26/09/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-11)
    12. [Weekly 12: 03/10/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-12)
    13. [Weekly 13: 17/10/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-13)
-   14. [Weekly 14: 24/10/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-24)
+   14. [Weekly 14: 24/10/2024](https://github.com/Dalolito/EafitSpaces/wiki/Weekly-14)
 
 
 
