@@ -25,7 +25,8 @@
 |     RF22                          |     The system could show an interactive map feature.                                                                                                                                                          |     No                        |
 |     RF23                          |      The system could show a heat map of university buildings only   for the administrative staff.                                                                                                             |     No                        |
 
-
+# 2. Infographic
+![Infografía Técnicas de Aprendizaje Divertido Azul y Verde](https://github.com/user-attachments/assets/e16faa97-3b98-4b3e-b343-dfb871c261df)
 
 
 
