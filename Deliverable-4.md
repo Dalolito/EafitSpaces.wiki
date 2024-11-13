@@ -28,6 +28,14 @@
 # 2. Infographic
 ![Infografía Técnicas de Aprendizaje Divertido Azul y Verde](https://github.com/user-attachments/assets/e16faa97-3b98-4b3e-b343-dfb871c261df)
 
+# 3. System design
+
+# 4. Usability analysis
+
+# 5. Future work
+### In addition to implementing the requirements that were not achieved, it could be useful to Allow users to sync their reservations with external calendar services like Google Calendar, Outlook, or Apple Calendar. It would also be very important that when it is implemented in the university it should be integrated with Epik since in this way the class schedules will be shown as already booked schedules allowing better coordination between the two.
+
+
 
 
 
