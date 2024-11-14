@@ -19,3 +19,14 @@ I will continue to work on my requirement and look for the most efficient way to
 
 ### There is an obstacle in the way?
 It was a little difficult for me to know how to carry out the request since there were several ways and I didn't know which one was the most effective.
+
+## Camilo:   
+
+### What did you do last week?
+I will start working on my requirement to finish as quickly as possible.
+
+### What are you going to do next week?
+I will continue working on my requirement and researching the best way to do it.
+
+### There is an obstacle in the way?
+None
