@@ -19,3 +19,14 @@ I will look over the comments made about our project so that I can make the nece
 
 ### There is an obstacle in the way?
 Perhaps including the validation of the requirements will attract us a little bit
+
+## Camilo:   
+
+### What did you do last week?
+I finish with my requirements and also make corrections to the project that I was able to observe in the development.
+
+### What are you going to do next week?
+I will start making the corrections made by the teacher in the project
+
+### There is an obstacle in the way?
+None
