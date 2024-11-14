@@ -65,9 +65,10 @@ Copiar código
 > * [Link Video potencial user 3](https://youtu.be/p3vBgbH7ubA)
 
 # 8. Project Management
-## 8.1
+## 8.1 Backlog
 > * [Backlog](https://github.com/users/Dalolito/projects/2)
-
+## 8.1 weekly meetings
+> * [wiki](https://github.com/Dalolito/EafitSpaces/wiki)
 
 
 
