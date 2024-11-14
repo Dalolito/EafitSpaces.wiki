@@ -19,3 +19,14 @@ I will wait for the feedback and start discussing with my group the next require
 
 ### There is an obstacle in the way?
 Since no feedback was provided maybe we don't know what to make better
+
+## Camilo:   
+
+### What did you do last week?
+I finished my assigned requirements for this sprint
+
+### What are you going to do next week?
+After presenting I would like to internalize the corrections made by the teacher
+
+### There is an obstacle in the way?
+None
