@@ -29,6 +29,17 @@
 ![Infografía Técnicas de Aprendizaje Divertido Azul y Verde](https://github.com/user-attachments/assets/e16faa97-3b98-4b3e-b343-dfb871c261df)
 
 # 3. System design
+## 3.1 Deployment Diagram
+
+[[images/deploymentDiagram.jpg]]
+
+## 3.2 Component Diagram
+
+[[images/componentDiagram.jpg]]
+
+## 3.3 Data Model
+
+![image](https://github.com/user-attachments/assets/f887dd9c-2359-401c-9e16-74b5dd8ba14c)
 
 # 4. Usability analysis
 
