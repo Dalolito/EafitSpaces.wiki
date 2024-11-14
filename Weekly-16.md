@@ -17,3 +17,13 @@ I will finish my requirement, adjust the data diagram according to the professor
 
 ### There is an obstacle in the way?
 The working times due to the fact that two people are working on the same template.
+
+## Camilo: 
+### What did you do last week?
+I started with my requirements and researching how to use AI
+
+### What are you going to do next week?
+I will continue with my requirements and look for alternatives in case the use of artificial intelligence becomes complicated.
+
+### There is an obstacle in the way?
+Learn how to use artificial intelligence for something specific
