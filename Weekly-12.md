@@ -19,3 +19,14 @@ I will begin finalizing the last details of my requirements and clarifying deliv
 
 ### There is an obstacle in the way?
 In this week I didn't resent any obstacles 
+
+## Camilo:   
+
+### What did you do last week?
+I continued with the development of my requirement and correcting other parts that arose while developing mine.
+
+### What are you going to do next week?
+I will finish my request in which notifications will finally be displayed in the project
+
+### There is an obstacle in the way?
+Connect past tasks to my current requirement as issues arise
