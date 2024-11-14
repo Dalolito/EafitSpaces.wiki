@@ -17,3 +17,13 @@ I will begin the development of my requirement.
 
 ### There is an obstacle in the way?
 I need to work on the same templates as other team members, so we need to coordinate our working times.
+
+## Camilo: 
+### What did you do last week?
+I started studying the use of the OpenAI API to use it in our project
+
+### What are you going to do next week?
+I will start the structure of the requirements
+
+### There is an obstacle in the way?
+None
