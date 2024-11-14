@@ -67,7 +67,7 @@ Copiar código
 # 8. Project Management
 ## 8.1 Backlog
 > * [Backlog](https://github.com/users/Dalolito/projects/2)
-## 8.1 weekly meetings
+## 8.2 weekly meetings
 > * [wiki](https://github.com/Dalolito/EafitSpaces/wiki)
 
 
