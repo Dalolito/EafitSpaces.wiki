@@ -56,14 +56,13 @@ Copiar código
 
 # 5. Future work
  In addition to implementing the requirements that were not achieved, it could be useful to Allow users to sync their reservations with external calendar services like Google Calendar, Outlook, or Apple Calendar. It would also be very important that when it is implemented in the university it should be integrated with Epik since in this way the class schedules will be shown as already booked schedules allowing better coordination between the two.
-# 5. Repository
+# 6. Repository
 > * [Link Repository](https://github.com/Dalolito/EafitSpaces)
-
-
-
-
-
-
+# 7. Video
+> * [Link Video](https://eafit-my.sharepoint.com/:v:/g/personal/cmonsalvem_eafit_edu_co/EQHaMMi9owNGjZQnUH8nhYwB7f6ulM78Ma86_HO_3tOWmg?e=anAeOd&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+* [Link Video potencial user 1](https://eafit-my.sharepoint.com/:v:/r/personal/dloperal2_eafit_edu_co/Documents/Grabaciones/Llamada%20con%20Camilo%20y%202%20m%C3%A1s-20241017_150711-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?csf=1&web=1&e=eh0cCd&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+* [Link Video potencial user 2](https://youtu.be/peycdd9dhSs)
+* [Link Video potencial user 3](https://youtu.be/p3vBgbH7ubA)
 
 
 
