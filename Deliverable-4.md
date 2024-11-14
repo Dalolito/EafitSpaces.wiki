@@ -56,6 +56,8 @@ Copiar código
 
 # 5. Future work
  In addition to implementing the requirements that were not achieved, it could be useful to Allow users to sync their reservations with external calendar services like Google Calendar, Outlook, or Apple Calendar. It would also be very important that when it is implemented in the university it should be integrated with Epik since in this way the class schedules will be shown as already booked schedules allowing better coordination between the two.
+# 5. Repository
+> * [Link Repository](https://github.com/Dalolito/EafitSpaces)
 
 
 
