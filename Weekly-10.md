@@ -19,3 +19,14 @@ I will start working on my requirements and also on the confirmations of the abo
 
 ### There is an obstacle in the way?
 For the moment only the fact of making the confirmations and that the requirements are complete. 
+
+## Camilo:   
+
+### What did you do last week?
+We review all the corrections made in the last sprint to make corrections and also distribute the new requirements
+
+### What are you going to do next week?
+I will start working on my requirements and implement the corrections made
+
+### There is an obstacle in the way?
+None because the requirements are completed
