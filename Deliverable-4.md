@@ -43,6 +43,17 @@
 
 # 4. Usability analysis
 
+Claro, aquí tienes la tabla convertida a formato Markdown para GitHub:
+
+markdown
+Copiar código
+| Comment / Observation                                                                 | Possible Improvement Action                                                                              | Improvement Implementation (Yes / No) |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|---------------------------------------|
+| The user commented that it would be good if it worked with the institutional username and password. | To associate the user database with the university's database. 4o with canvas                            | NO                                    |
+| Generate a receipt or email to confirm the room reservation.                           | Although the reservation history already shows that there is a reservation, it could also be sent via email. | Yes (Mailbox)                         |
+| Change the delete symbol from yellow to red                                            | Change the delete symbol from yellow to red                                                              | Yes                                   |
+| Have more vibrant colors in the interface                                              | Use other colors from the palette, such as orange, for certain buttons.                                  | Yes                                   |
+
 # 5. Future work
  In addition to implementing the requirements that were not achieved, it could be useful to Allow users to sync their reservations with external calendar services like Google Calendar, Outlook, or Apple Calendar. It would also be very important that when it is implemented in the university it should be integrated with Epik since in this way the class schedules will be shown as already booked schedules allowing better coordination between the two.
 
